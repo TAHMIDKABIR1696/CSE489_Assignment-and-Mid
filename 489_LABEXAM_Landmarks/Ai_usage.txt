@@ -1,0 +1,81 @@
+============================================================
+AI USAGE DECLARATION
+CSE 489 Lab Exam - Smart Geo-Tagged Landmarks (v5)
+Project: 489_labexam_landmarks
+Student: MD. TAHMID KABIR    ID: 22301696
+============================================================
+
+
+1. AI TOOL USED
+------------------------------------------------------------
+Tool: Claude (made by Anthropic), used in the Claude chat app.
+Period: 3 December 2026, during the exam period.
+
+
+2. WHAT I GAVE THE AI
+------------------------------------------------------------
+  - The exam paper (CSE_489_Lab_Exam_v5.pdf).
+  - My requests, for example: the file structure and the backend code with porper api usage
+I did NOT give the AI my private API key.
+[CHANGE THIS LINE if it is not true.]
+
+
+3. WHAT THE AI DID
+------------------------------------------------------------
+  a) Planning and guide
+     The AI explained the exam requirements in simple steps and
+     proposed the architecture: Room as the local database,
+     Retrofit for the API, one WorkManager worker for the offline
+     queue and the visit-job polling, and osmdroid for the map.
+
+  b) Code generation
+     The AI wrote the first version of the project files:
+       - Gradle dependency setup and the manifest changes
+       - data layer: models, Room database, Retrofit API, repository
+       - VisitSyncWorker (WorkManager)
+       - helper classes (location, image compression, score color)
+       - UI: MainActivity, the four fragments, adapters, ViewModel
+       - XML layouts and the bottom navigation menu
+     I copied this code into Android Studio.
+
+
+4. WHAT I DID MYSELF
+------------------------------------------------------------
+  - Created the Android Studio project and set the package name.
+  - Added my API key and set up Gradle and the manifest.
+  - Ran the app on the emulator/phone and tested every feature:
+    list, map, visit, offline queue, add landmark, delete/undo.
+  - Found and fixed errors (for example the wrong API path).
+  - Changed or rewrote these parts: [LIST THEM].
+  - Made git commits as I completed each step.
+
+
+5. HOW I CHECKED THE AI'S WORK
+------------------------------------------------------------
+  - I ran the app and tested each requirement from the exam paper.
+  - I compared API behavior with the API documentation.
+  - I tested offline behavior with airplane mode: the visit stayed
+    queued and was sent after the network returned.
+  - The AI could not run the code or reach the exam server, so
+    its code was untested until I ran it. Some parts needed
+    fixes, as described in section 3c.
+
+
+6. WHAT I UNDERSTAND AND CAN EXPLAIN
+------------------------------------------------------------
+I can explain these parts of my project:
+  - How Room caches landmarks and why the UI reads from it.
+  - How a visit moves through QUEUED -> PENDING -> DONE/FAILED.
+  - Why visit_landmark is asynchronous and how get_job_status
+    polling works inside WorkManager.
+  - Why create_landmark must be multipart/form-data.
+  - How the marker color is calculated from the score.
+
+7. STATEMENT
+------------------------------------------------------------
+I have described my AI use as honestly as I can. I did not copy a
+project from another student, and I did not share my full solution
+with anyone.
+
+Signed: 22301696
+Date:   4.12.2026
